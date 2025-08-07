@@ -1,0 +1,19 @@
+.env
+.venv
+__pycache__
+Models
+dockerfile
+.dockerignore
+Generated_Images
+Generated_Songs
+__pycache__
+.DS_Store
+Screams
+thumbnails
+Watermark
+music_db
+silent-screamer-ai-app
+silent-screamer-ai-app (2)
+silent-screamer-ai-app.tar
+silent-screamer-ai-app.tar
+rag_data/

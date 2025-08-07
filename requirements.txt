@@ -1,0 +1,13 @@
+numpy
+pandas
+python-dotenv
+fastapi
+uvicorn
+pydantic
+requests
+psycopg2-binary 
+sentence-transformers 
+openpyxl
+pydub
+hume>=0.3.0
+aiohttp>=3.8.0
